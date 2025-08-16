@@ -1,0 +1,55 @@
+Browser Extensions Security Task
+
+TOOLS USED:
+- Operating System: Ubuntu
+- Browser: Firefox (latest version)
+- Browser Extension/Add-ons Manager
+
+TASKS COMPLETED & ACTIONS TAKEN:
+
+1. Open Extensions Manager:
+   - Opened Firefox.
+   - Navigated to Menu → Add-ons and Themes → Extensions.
+
+2. Review Installed Extensions:
+   - Carefully checked the list of all installed extensions.
+
+3. Check Permissions and Reviews:
+   - For each extension, reviewed permissions requested.
+   - Searched extension reviews and developer details.
+
+4. Identify Unused or Suspicious Extensions:
+   - Marked extensions that were no longer in use.
+   - Flagged extensions requesting excessive permissions.
+
+5. Remove Extensions:
+   - Removed unnecessary or suspicious extensions using the “Remove” button.
+
+6. Restart Browser:
+   - Restarted Firefox to apply changes.
+   - Verified extensions list after restart.
+
+7. Research on Malicious Extensions:
+   - Malicious browser extensions can:
+       • Track browsing history and steal sensitive data.
+       • Inject ads or redirect websites.
+       • Capture login credentials and cookies.
+       • Degrade browser performance and stability.
+
+8. Document Steps and Removed Extensions:
+   - Steps taken recorded as above.
+   - Suspicious/unneeded extensions were removed to reduce risk.
+
+SUMMARY: EXTENSION SECURITY BENEFITS AND LIMITATIONS
+
+Benefits of Extension Review:
+- Improves browser performance.
+- Reduces attack surface from third-party extensions.
+- Ensures only trusted, well-reviewed extensions remain.
+- Enhances privacy by removing unnecessary tracking.
+
+Limitations:
+- Some useful extensions require high-level permissions that may look risky.
+- Regular monitoring is required as updates can change extension behavior.
+- Users must rely on browser store security, which may not catch all threats.
+
